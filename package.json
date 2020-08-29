@@ -1,15 +1,15 @@
 {
   "name": "vuejs-dialog",
-  "version": "1.4.1",
+  "version": "1.4.2",
   "description": "A lightweight, promise based alert, prompt and confirm dialog",
   "main": "dist/vuejs-dialog.min.js",
   "directories": {
     "docs": "docs"
   },
   "scripts": {
-    "dev": "node node_modules/cross-env/dist/bin/cross-env NODE_ENV=development webpack-dev-server --inline --progress --open --config webpack.docs.config.js ",
+    "dev": "node init && node node_modules/cross-env/dist/bin/cross-env NODE_ENV=development webpack-dev-server --inline --progress --open --config webpack.docs.config.js ",
     "docs": "node node_modules/cross-env/dist/bin/cross-env NODE_ENV=production webpack --config=webpack.docs.config.js --progress --hide-modules",
-    "build": "node node_modules/cross-env/dist/bin/cross-env NODE_ENV=production webpack --config=webpack.config.js --progress --hide-modules",
+    "build": "node init && node node_modules/cross-env/dist/bin/cross-env NODE_ENV=production webpack --config=webpack.config.js --progress --hide-modules",
     "test:watch": "node node_modules/cross-env/dist/bin/cross-env NODE_ENV=test BABEL_ENV=test ./node_modules/karma/bin/karma start test/unit/karma.config.js --delay",
     "test": "node node_modules/cross-env/dist/bin/cross-env NODE_ENV=test BABEL_ENV=test ./node_modules/karma/bin/karma start test/unit/karma.config.js --single-run --delay"
   },
@@ -69,7 +69,7 @@
     "mini-css-extract-plugin": "^0.4.1",
     "mocha": "^4.0.1",
     "mocha-webpack": "^0.7.0",
-    "node-sass": "^4.9.2",
+    "node-sass": "^4.14.1",
     "postcss-loader": "^2.1.6",
     "promise-polyfill": "^6.0.2",
     "sass-loader": "^6.0.6",
